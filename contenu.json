@@ -1,0 +1,177 @@
+{
+ "titre": "L'iPhone comme poste de commande",
+ "chapo": "Six apps installées cette nuit. Voilà ce qu'elles changent vraiment, ce qu'elles ne changeront pas, et par quoi commencer.",
+ "meta": "Analyse · 23 novembre 2026 · 6 min",
+ "img": "img/",
+ "photo_une": {
+  "src": "tokn.jpg",
+  "cap": "Tokn sur l'iPhone, en simulateur, le 22 novembre"
+ },
+ "hook": "Le gain n'est pas de monter plus vite. C'est de ne plus jamais attendre le Mac.",
+ "chapitres": [
+  {
+   "titre": "Le fil",
+   "accroche": "Quatre ruptures, pas un manque d'outils.",
+   "paras": [
+    "Aujourd'hui une vidéo traverse quatre machines avant d'exister : l'iPhone qui filme, le NAS qui stocke, le Mac qui monte, le cerveau qui publie. Chaque passage attend quelque chose de toi, et chaque attente est une occasion de lâcher.",
+    "Le natif iPhone ne sert pas à rajouter un écran. Il sert à supprimer ces attentes : décider en un tap là où tu es, et laisser les machines se parler sans toi."
+   ],
+   "chiffre": {
+    "v": "4",
+    "t": "ruptures entre tourner et publier : stockage, montage, validation, publication. Chacune coûte des heures, parfois des jours."
+   },
+   "note": "Le contradicteur, sans ton contexte : monter n'est pas ton goulot. Tu as déjà un dérush automatique ; tu postes peu par peur et parce que le contenu ne te plaît plus. Une app de plus peut servir à éviter ce sujet. Je garde cette phrase en tête dans tout ce qui suit.",
+   "citation": "Le gain n'est pas de monter plus vite. C'est de ne plus jamais attendre le Mac."
+  },
+  {
+   "titre": "Ce que le natif débloque",
+   "accroche": "Six capacités qu'une page web n'aura jamais.",
+   "paras": [
+    "Une coquille native autour d'une page web ne change rien à l'écran. Ce qui change, c'est tout ce qui se passe autour de l'écran : hors ligne, en fond, depuis une autre app, depuis une notification."
+   ],
+   "photo": {
+    "src": "ile.jpg",
+    "cap": "L'île : la question de Claude, ses options en boutons, sans ouvrir l'app"
+   },
+   "tableau": {
+    "cols": ["Capacité", "Ce que ça change", "État"],
+    "rows": [
+     ["Notification à boutons", "Tu réponds à une QUESTION sans rien ouvrir ; les missions ne s'arrêtent plus en t'attendant", "Reçue cette nuit, boutons à vérifier"],
+     ["Widgets interactifs", "Je garde / Je passe, Tourné, repas : vingt micro-décisions par jour dans les temps morts", "Construits, pas vus sur l'iPhone"],
+     ["Partage depuis toute app", "Un produit vu sur Instagram ou Safari part à Claude en deux taps, au moment où tu le vois", "Raccourcis signés, pas testés"],
+     ["Hors ligne sur la puce", "Transcription et tri sans réseau (SpeechAnalyzer, modèle local iOS 26) : fini la dépendance au VPN", "Pas commencé"],
+     ["Envoi en fond", "Les rushs montent au cerveau la nuit sur le Wi-Fi de l'hôtel, app fermée", "Pas commencé"],
+     ["Siri, bouton Action, caméra", "« Dis à Claude », « c'est quelle marque ? » sans toucher l'écran", "Vague 3, pas commencée"]
+    ]
+   }
+  },
+  {
+   "titre": "Production : la rampe, pas le monteur",
+   "accroche": "Ne code pas un éditeur vidéo.",
+   "paras": [
+    "Edits de Meta et CapCut font déjà le montage de poche : coupes, sous-titres, modèles. Refaire ça, c'est six mois pour arriver derrière eux. Ce qui n'existe nulle part, c'est la rampe entre ta prise et ta file d'essais.",
+    "La rampe : tu filmes, tu partages les prises à Tokn, le cerveau dérushe avec le pipeline qui existe déjà, et tu reçois une notification avec trois versions à swiper. Celle que tu gardes part dans la file d'essais. Le Mac n'est plus dans la boucle."
+   ],
+   "etapes": [
+    {"titre": "Partager les prises", "texte": "Depuis Photos, en deux taps, même sur un réseau lent : l'envoi se fait en fond."},
+    {"titre": "Dérush sur le cerveau", "texte": "derush-court, entredeux, audit : les mêmes règles, les mêmes coupes, sans toi."},
+    {"titre": "Swiper les versions", "texte": "Notification, trois aperçus, un geste. La version gardée rejoint /essais avec sa légende à valider."},
+    {"titre": "Habiller ailleurs", "texte": "Cadre blanc et sous-titres passent par Edits ou par le robot Tester, pas par une app maison."}
+   ],
+   "chiffre": {
+    "v": "< 24 h",
+    "t": "entre la prise et le reel d'essai publié. En voyage, c'est aujourd'hui plusieurs jours, et une file de vingt versions attendait sur le NAS le 9 novembre."
+   },
+   "note": "Le x10 n'est pas sur la vitesse de montage. Il est sur le nombre de vidéos qui sortent vraiment, et il dépend d'un geste : accepter de publier en essai une version imparfaite. L'app rend ce geste plus petit ; elle ne le fait pas pour toi."
+  },
+  {
+   "titre": "Vie perso : trois gestes d'un tap",
+   "accroche": "Rien à ouvrir, rien à chercher.",
+   "paras": [
+    "Ton journal d'humeur est vide depuis fin octobre, pas parce que tu ne veux pas, mais parce qu'il faut ouvrir une page. Une notification à minuit avec cinq boutons règle ça. Même logique pour les repas et la concentration."
+   ],
+   "liste": [
+    {"titre": "Humeur", "texte": "notification à minuit, cinq chiffres en boutons, zéro page à ouvrir."},
+    {"titre": "Repas", "texte": "photo depuis le widget Calories, l'analyse arrive en notification."},
+    {"titre": "Concentration", "texte": "minuteur de 25 minutes dans l'île, la tâche damienprime fermée d'un tap à la fin."}
+   ],
+   "note": "Le sommeil reste hors champ, comme tu l'as demandé. Aucun de ces trois gestes n'y touche."
+  },
+  {
+   "titre": "Diggeur : du produit vu à la fiche en dix secondes",
+   "accroche": "Le site ne manque pas d'écran, il manque de ta voix.",
+   "paras": [
+    "Le natif ne réglera ni le coût du site ni les deux liens sur trois qui ne rapportent rien : ça, c'est du suivi d'affiliation et une décision avec Alexi. Ce qu'il règle, c'est la distance entre un produit que tu vois et une fiche en brouillon.",
+    "Le geste : tu vois un produit sur Instagram, Safari ou dans Scrap ; Partager, Diggeur ; la fiche naît en brouillon avec les règles d'Alexi (vendeur, nom sans la marque, fond blanc). Et tu ajoutes vingt secondes de vocal : deux points forts, deux limites. C'est ce que personne d'autre ne peut mettre sur ce site."
+   ],
+   "liste": [
+    {"titre": "Partager, fiche", "texte": "le script URL vers fiche tourne déjà sur le Mac ; il lui manque la porte d'entrée depuis l'iPhone et une copie sur le cerveau."},
+    {"titre": "Promo qui te concerne", "texte": "Scrap repère une baisse sur un produit de tes sélections : notification, un tap, la fiche est à jour."},
+    {"titre": "Ta voix", "texte": "un vocal par fiche, transcrit sur la puce, posé en haut de la fiche. Dix par semaine suffisent."}
+   ],
+   "chiffre": {
+    "v": "2 sur 3",
+    "t": "liens Diggeur qui ne rapportent rien (audit du 29 septembre). Aucune app ne corrige ça : c'est un chantier d'affiliation, à dater avec Alexi."
+   }
+  },
+  {
+   "titre": "Marques et sélections : décider en marchant",
+   "accroche": "532 trouvailles attendent ton pouce.",
+   "paras": [
+    "Trouvaille est déjà un geste de téléphone : droite je garde, gauche je passe. Sur un widget, ça devient dix décisions dans une file d'attente, sans ouvrir l'app. Les sélections suivent le même chemin : tes cœurs posés depuis l'iPhone, lus par le monteur.",
+    "Le prérequis caché : aujourd'hui tes cœurs vivent dans le navigateur de chaque appareil. Tant qu'ils ne sont pas au serveur, l'iPhone et le Mac ne se parlent pas. C'est le premier vrai chantier, invisible et décisif."
+   ],
+   "photo": {
+    "src": "icones.jpg",
+    "cap": "Les trois familles d'icônes dessinées pour les six apps"
+   },
+   "liste": [
+    {"titre": "Widget Trouvaille", "texte": "construit. À poser sur l'écran d'accueil et à juger pendant une semaine."},
+    {"titre": "C'est quelle marque ?", "texte": "appareil photo sur une pièce, Visual Intelligence propose la fiche Marques. Vague 3, iOS 26."},
+    {"titre": "Cœurs au serveur", "texte": "une identité, une mémoire des choix, lue par le monteur et par Préparer la vidéo."}
+   ],
+   "chiffre": {
+    "v": "532",
+    "t": "candidates dans Trouvaille au 22 novembre, triées par note. Dix par jour depuis un widget, et la file est vide avant ton retour."
+   }
+  },
+  {
+   "titre": "Les pièges",
+   "accroche": "Ce qui peut te faire perdre un mois.",
+   "paras": [
+    "Quatre façons de rater ce virage, toutes déjà vues chez toi ou chez d'autres."
+   ],
+   "liste": [
+    {"titre": "Un outil de plus", "texte": "six apps, quatorze raccourcis, des widgets. Règle : rien de neuf pendant trente jours ; on mesure ce qui est installé."},
+    {"titre": "Le réseau", "texte": "le natif ne répare pas Tailscale. Seuls le push et ce qui tourne sur la puce passent sans VPN. Tout le reste doit marcher hors ligne d'abord, puis se synchroniser."},
+    {"titre": "La maintenance", "texte": "profil valable un an, build à refaire à chaque changement, Mac allumé et déverrouillé. Xcode Cloud, 25 heures par mois incluses, peut sortir le Mac de la boucle pour les mises à jour."},
+    {"titre": "Le vrai goulot", "texte": "la peur de publier et un contenu qui ne te ressemble plus. Aucune app ne le règle. La rampe rend chaque publication plus petite ; le reste se travaille ailleurs."}
+   ],
+   "citation": "Rien de neuf pendant trente jours. On mesure ce qui est installé."
+  },
+  {
+   "titre": "Les chantiers, dans l'ordre",
+   "accroche": "Datés, pour ne pas les découvrir au dernier moment.",
+   "paras": [
+    "Deux dates dures tombent pendant ton retour. Le reste se décide avec les chiffres des trente jours."
+   ],
+   "tableau": {
+    "cols": ["Quand", "Chantier", "Pourquoi maintenant"],
+    "rows": [
+     ["Cette semaine", "Utiliser ce qui est installé : notifs à boutons, widget Trouvaille, trois raccourcis", "Zéro code. On apprend ce qui sert avant d'en construire."],
+     ["Avant le 13 décembre", "La rampe v0 : partager les prises, dérush cerveau, swipe, essais", "Tu rentres avec une file d'essais qui se remplit depuis ta poche."],
+     ["Avant le 14 décembre", "Migrer le tunnel de Singapour ; rafraîchir le jeton Instagram avant le 25", "Deux dates dures. Un oubli coupe Calories et les essais."],
+     ["Janvier", "Cœurs et choix au serveur, une seule identité ; mises à jour sans câble", "Tout le multi-appareil en dépend."],
+     ["Février", "Hors ligne sur la puce : transcription locale, tri local, envoi en fond", "Le voyage suivant se fait sans VPN."],
+     ["Mars", "Vague 3 : Siri, bouton Action, Visual Intelligence, décision Apple Watch", "Seulement si les trente jours ont prouvé l'usage."]
+    ]
+   },
+   "note": "Automatisations iOS 27 sans code, à régler l'iPhone en main en dix minutes : capture d'écran, donc Lien à Claude ; notification Instagram contenant « collab », donc Radar."
+  },
+  {
+   "titre": "Par quoi commencer",
+   "accroche": "Une chose cette semaine.",
+   "paras": [
+    "Pose le widget Trouvaille, réponds à la prochaine QUESTION depuis la notification, installe les trois raccourcis. Le 23 décembre, note trois chiffres : reels publiés par semaine, délai entre la prise et la publication, décisions prises depuis un widget."
+   ],
+   "chiffre": {
+    "v": "3",
+    "t": "chiffres le 23 décembre, et rien d'autre à mesurer d'ici là."
+   },
+   "quiz": {
+    "q": "Où est le gain du natif iPhone ?",
+    "options": [
+     "Monter dix fois plus vite",
+     "Supprimer les attentes entre tourner et publier",
+     "Avoir plus d'apps sur l'écran d'accueil"
+    ],
+    "bonne": 1,
+    "ok": "Décider là où tu es, et laisser les machines se parler.",
+    "ko": "Non. Relis le fil : le montage n'est pas le goulot."
+   }
+  }
+ ],
+ "credits": [
+  "Captures : simulateur iPhone 17 Pro Max et planche d'icônes Tokn, 22 novembre 2026"
+ ]
+}
