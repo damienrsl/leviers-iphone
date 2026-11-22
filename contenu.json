@@ -33,17 +33,14 @@
     "src": "ile.jpg",
     "cap": "L'île : la question de Claude, ses options en boutons, sans ouvrir l'app"
    },
-   "tableau": {
-    "cols": ["Capacité", "Ce que ça change", "État"],
-    "rows": [
-     ["Notification à boutons", "Tu réponds à une QUESTION sans rien ouvrir ; les missions ne s'arrêtent plus en t'attendant", "Reçue cette nuit, boutons à vérifier"],
-     ["Widgets interactifs", "Je garde / Je passe, Tourné, repas : vingt micro-décisions par jour dans les temps morts", "Construits, pas vus sur l'iPhone"],
-     ["Partage depuis toute app", "Un produit vu sur Instagram ou Safari part à Claude en deux taps, au moment où tu le vois", "Raccourcis signés, pas testés"],
-     ["Hors ligne sur la puce", "Transcription et tri sans réseau (SpeechAnalyzer, modèle local iOS 26) : fini la dépendance au VPN", "Pas commencé"],
-     ["Envoi en fond", "Les rushs montent au cerveau la nuit sur le Wi-Fi de l'hôtel, app fermée", "Pas commencé"],
-     ["Siri, bouton Action, caméra", "« Dis à Claude », « c'est quelle marque ? » sans toucher l'écran", "Vague 3, pas commencée"]
-    ]
-   }
+   "liste": [
+    {"titre": "Notification à boutons", "texte": "tu réponds à une QUESTION sans rien ouvrir ; les missions ne s'arrêtent plus en t'attendant. État : reçue cette nuit, boutons à vérifier."},
+    {"titre": "Widgets interactifs", "texte": "Je garde / Je passe, Tourné, repas : vingt micro-décisions par jour dans les temps morts. État : construits, pas vus sur l'iPhone."},
+    {"titre": "Partage depuis toute app", "texte": "un produit vu sur Instagram ou Safari part à Claude en deux taps, au moment où tu le vois. État : raccourcis signés, pas testés."},
+    {"titre": "Hors ligne sur la puce", "texte": "transcription et tri sans réseau (SpeechAnalyzer, modèle local iOS 26) : fini la dépendance au VPN. État : pas commencé."},
+    {"titre": "Envoi en fond", "texte": "les rushs montent au cerveau la nuit sur le Wi-Fi de l'hôtel, app fermée. État : pas commencé."},
+    {"titre": "Siri, bouton Action, caméra", "texte": "« Dis à Claude », « c'est quelle marque ? » sans toucher l'écran. État : vague 3, pas commencée."}
+   ]
   },
   {
    "titre": "Production : la rampe, pas le monteur",
@@ -118,9 +115,6 @@
   {
    "titre": "Les pièges",
    "accroche": "Ce qui peut te faire perdre un mois.",
-   "paras": [
-    "Quatre façons de rater ce virage, toutes déjà vues chez toi ou chez d'autres."
-   ],
    "liste": [
     {"titre": "Un outil de plus", "texte": "six apps, quatorze raccourcis, des widgets. Règle : rien de neuf pendant trente jours ; on mesure ce qui est installé."},
     {"titre": "Le réseau", "texte": "le natif ne répare pas Tailscale. Seuls le push et ce qui tourne sur la puce passent sans VPN. Tout le reste doit marcher hors ligne d'abord, puis se synchroniser."},
@@ -132,20 +126,14 @@
   {
    "titre": "Les chantiers, dans l'ordre",
    "accroche": "Datés, pour ne pas les découvrir au dernier moment.",
-   "paras": [
-    "Deux dates dures tombent pendant ton retour. Le reste se décide avec les chiffres des trente jours."
+   "liste": [
+    {"titre": "Cette semaine", "texte": "utiliser ce qui est installé : notifs à boutons, widget Trouvaille, trois raccourcis. Zéro code : on apprend ce qui sert avant d'en construire."},
+    {"titre": "Avant le 13 décembre", "texte": "la rampe v0 : partager les prises, dérush cerveau, swipe, essais. Tu rentres avec une file d'essais qui se remplit depuis ta poche."},
+    {"titre": "Avant le 14 décembre", "texte": "migrer le tunnel de Singapour ; rafraîchir le jeton Instagram avant le 25. Deux dates dures : un oubli coupe Calories et les essais."},
+    {"titre": "Janvier", "texte": "cœurs et choix au serveur, une seule identité ; mises à jour sans câble. Tout le multi-appareil en dépend."},
+    {"titre": "Février", "texte": "hors ligne sur la puce : transcription locale, tri local, envoi en fond. Le voyage suivant se fait sans VPN."},
+    {"titre": "Mars", "texte": "vague 3 : Siri, bouton Action, Visual Intelligence, décision Apple Watch. Seulement si les trente jours ont prouvé l'usage."}
    ],
-   "tableau": {
-    "cols": ["Quand", "Chantier", "Pourquoi maintenant"],
-    "rows": [
-     ["Cette semaine", "Utiliser ce qui est installé : notifs à boutons, widget Trouvaille, trois raccourcis", "Zéro code. On apprend ce qui sert avant d'en construire."],
-     ["Avant le 13 décembre", "La rampe v0 : partager les prises, dérush cerveau, swipe, essais", "Tu rentres avec une file d'essais qui se remplit depuis ta poche."],
-     ["Avant le 14 décembre", "Migrer le tunnel de Singapour ; rafraîchir le jeton Instagram avant le 25", "Deux dates dures. Un oubli coupe Calories et les essais."],
-     ["Janvier", "Cœurs et choix au serveur, une seule identité ; mises à jour sans câble", "Tout le multi-appareil en dépend."],
-     ["Février", "Hors ligne sur la puce : transcription locale, tri local, envoi en fond", "Le voyage suivant se fait sans VPN."],
-     ["Mars", "Vague 3 : Siri, bouton Action, Visual Intelligence, décision Apple Watch", "Seulement si les trente jours ont prouvé l'usage."]
-    ]
-   },
    "note": "Automatisations iOS 27 sans code, à régler l'iPhone en main en dix minutes : capture d'écran, donc Lien à Claude ; notification Instagram contenant « collab », donc Radar."
   },
   {
